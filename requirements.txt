@@ -1,0 +1,6 @@
+dvc
+pytest
+numpy
+scikit-learn
+pandas
+fastapi
